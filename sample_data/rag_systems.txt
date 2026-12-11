@@ -1,0 +1,18 @@
+Retrieval-Augmented Generation combines information
+retrieval with language model generation.
+
+Document chunking divides long documents into smaller
+text passages.
+
+Embeddings represent text as numerical vectors.
+
+Cosine similarity measures the similarity between vectors.
+
+A retriever selects relevant passages for a user question.
+
+A language model generates an answer using retrieved context.
+
+Citations help users trace answers to source passages.
+
+Retrieval recall measures how many relevant items
+were successfully retrieved.

@@ -1,0 +1,14 @@
+Artificial Intelligence is a branch of computer science
+that focuses on creating intelligent systems.
+
+Machine Learning is a subset of Artificial Intelligence
+that allows computers to learn patterns from data.
+
+Supervised Learning uses labeled training datasets.
+
+Unsupervised Learning identifies patterns in unlabeled data.
+
+Reinforcement Learning uses rewards and penalties
+to train intelligent agents.
+
+Deep Learning uses neural networks with multiple layers.

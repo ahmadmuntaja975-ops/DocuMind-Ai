@@ -1,0 +1,17 @@
+Python is a high-level programming language.
+
+C++ supports object-oriented programming.
+
+Encapsulation combines data and methods inside a class.
+
+Inheritance allows a class to acquire properties
+and methods from another class.
+
+Polymorphism allows different implementations
+to share a common interface.
+
+HTML provides the structure of web pages.
+
+CSS controls the visual presentation of web pages.
+
+JavaScript adds interactive behavior to websites.
