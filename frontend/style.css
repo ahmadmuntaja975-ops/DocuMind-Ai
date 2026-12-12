@@ -626,3 +626,32 @@ footer {
         scroll-behavior: auto !important;
     }
 }
+#uploadStatus {
+    line-height: 1.7;
+    padding: 10px;
+    border-radius: 8px;
+    background: #131c2e;
+}
+
+.server-status {
+    max-width: 240px;
+    overflow-wrap: anywhere;
+}
+
+.response-info {
+    overflow-wrap: anywhere;
+}
+
+.upload-zone:has(input:disabled) {
+    opacity: 0.6;
+    cursor: wait;
+}
+
+.citation[open] {
+    border-color: #818cf8;
+}
+
+.copy-btn:hover {
+    color: #818cf8;
+    border-color: #818cf8;
+}
