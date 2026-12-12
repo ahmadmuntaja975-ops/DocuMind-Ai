@@ -1,0 +1,230 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>DocuMind AI — Intelligent Workspace</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="background-glow"></div>
+
+    <header class="navbar">
+        <div class="brand">
+            <div class="logo">D</div>
+            <div>
+                <h2>DocuMind<span> AI</span></h2>
+                <small>Retrieval-Augmented Intelligence</small>
+            </div>
+        </div>
+
+        <div class="server-status" id="serverStatus">
+            Connecting...
+        </div>
+    </header>
+
+    <main class="workspace">
+
+        <aside class="sidebar">
+
+            <div class="eyebrow">WORKSPACE / 01</div>
+
+            <h2>Knowledge Base</h2>
+
+            <p class="muted">
+                Transform your documents into intelligent answers.
+            </p>
+
+            <label class="upload-zone" id="uploadZone">
+
+                <div class="upload-icon">↑</div>
+
+                <strong>Upload Documents</strong>
+
+                <small>Drag and drop or browse</small>
+
+                <small>PDF, DOCX, TXT · Max 10 MB</small>
+
+                <input type="file"
+                       id="fileInput"
+                       accept=".pdf,.docx,.txt"
+                       multiple hidden>
+            </label>
+
+            <p id="uploadStatus" class="muted"></p>
+
+            <div id="documentList"></div>
+
+            <div class="stats">
+
+                <div class="stat">
+                    <small>DOCUMENTS</small>
+                    <strong id="documentCount">0</strong>
+                </div>
+
+                <div class="stat">
+                    <small>CHUNKS</small>
+                    <strong id="chunkCount">0</strong>
+                </div>
+
+            </div>
+
+            <div class="model-card">
+
+                <div class="eyebrow">AI INFRASTRUCTURE</div>
+
+                <h3>Qwen 2.5</h3>
+
+                <p>Local Language Model · 1.5B</p>
+
+                <hr>
+
+                <h3>Nomic Embed Text</h3>
+
+                <p>Semantic Embedding Engine</p>
+
+                <div class="free-tag">
+                    ● Local inference · No paid API
+                </div>
+
+            </div>
+
+            <button class="secondary-btn" id="exportBtn">
+                Export Conversation
+            </button>
+
+            <button class="reset-btn" id="resetBtn">
+                Clear Workspace
+            </button>
+
+        </aside>
+
+        <section class="chat-panel">
+
+            <div class="chat-header">
+
+                <div>
+                    <div class="eyebrow">WORKSPACE / 02</div>
+                    <h2>Intelligent Assistant</h2>
+                </div>
+
+                <div class="tag">RAG ENGINE v1.0</div>
+
+            </div>
+
+            <div class="chat-messages"
+                 id="chatMessages"
+                 aria-live="polite">
+
+                <div class="welcome" id="welcome">
+
+                    <div class="ai-orb">✦</div>
+
+                    <div class="eyebrow">
+                        NEXT GENERATION DOCUMENT INTELLIGENCE
+                    </div>
+
+                    <h1>
+                        Your Knowledge.
+                        <br>
+                        <span>Reimagined.</span>
+                    </h1>
+
+                    <p>
+                        Explore your documents with intelligent
+                        answers and verifiable source citations.
+                    </p>
+
+                    <div class="feature-grid">
+
+                        <article>
+                            <span>01</span>
+                            <h3>Upload</h3>
+                            <p>Build your knowledge base.</p>
+                        </article>
+
+                        <article>
+                            <span>02</span>
+                            <h3>Discover</h3>
+                            <p>Ask meaningful questions.</p>
+                        </article>
+
+                        <article>
+                            <span>03</span>
+                            <h3>Verify</h3>
+                            <p>Inspect original sources.</p>
+                        </article>
+
+                    </div>
+
+                    <div class="suggestions">
+
+                        <button data-question="Summarize the uploaded documents.">
+                            Summarize documents
+                        </button>
+
+                        <button data-question="What are the key concepts?">
+                            Find key concepts
+                        </button>
+
+                        <button data-question="Explain the main topic.">
+                            Explain main topic
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="response-info" id="responseInfo">
+                Ready for your questions
+            </div>
+
+            <form id="questionForm">
+
+                <div class="input-wrapper">
+
+                    <input type="text"
+                           id="questionInput"
+                           placeholder="Ask anything about your documents..."
+                           maxlength="2000"
+                           autocomplete="off"
+                           required>
+
+                    <button type="submit" id="sendBtn">
+                        Send →
+                    </button>
+
+                </div>
+
+                <p class="disclaimer">
+                    AI-generated answers may contain errors.
+                    Verify the source passages.
+                </p>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <span>DocuMind AI © 2026</span>
+
+        <span>
+            Developed by Ahmad Muntaja Zubair
+        </span>
+
+        <span>Artificial Intelligence Project</span>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
