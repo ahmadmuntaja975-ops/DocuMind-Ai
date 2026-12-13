@@ -1,0 +1,783 @@
+[
+  {
+    "id": 1,
+    "category": "direct",
+    "question": "By what year is a formal community-input review of the AI RMF expected?",
+    "expected_answer": "No later than 2028.",
+    "keywords": [
+      "2028"
+    ],
+    "expected_pages": [
+      {
+        "source": "NIST.AI.100-1.pdf",
+        "page": 3
+      }
+    ],
+    "answerable": true
+  },
+  {
+    "id": 2,
+    "category": "direct",
+    "question": "How does the framework distinguish major and minor version changes?",
+    "expected_answer": "Major revisions change the generation number; minor revisions change the number after it.",
+    "keywords": [
+      "major",
+      "minor",
+      "generation"
+    ],
+    "expected_pages": [
+      {
+        "source": "NIST.AI.100-1.pdf",
+        "page": 3
+      }
+    ],
+    "answerable": true
+  },
+  {
+    "id": 3,
+    "category": "direct",
+    "question": "What outputs can an AI system generate according to the executive summary?",
+    "expected_answer": "Predictions, recommendations or decisions.",
+    "keywords": [
+      "predictions",
+      "recommendations",
+      "decisions"
+    ],
+    "expected_pages": [
+      {
+        "source": "NIST.AI.100-1.pdf",
+        "page": 6
+      }
+    ],
+    "answerable": true
+  },
+  {
+    "id": 4,
+    "category": "direct",
+    "question": "Is the AI RMF mandatory or voluntary?",
+    "expected_answer": "It is voluntary.",
+    "keywords": [
+      "voluntary"
+    ],
+    "expected_pages": [
+      {
+        "source": "NIST.AI.100-1.pdf",
+        "page": 7
+      }
+    ],
+    "answerable": true
+  },
+  {
+    "id": 5,
+    "category": "direct",
+    "question": "What four functions constitute the AI RMF Core?",
+    "expected_answer": "GOVERN, MAP, MEASURE and MANAGE.",
+    "keywords": [
+      "govern",
+      "map",
+      "measure",
+      "manage"
+    ],
+    "expected_pages": [
+      {
+        "source": "NIST.AI.100-1.pdf",
+        "page": 8
+      }
+    ],
+    "answerable": true
+  },
+  {
+    "id": 6,
+    "category": "direct",
+    "question": "What two factors determine negative risk?",
+    "expected_answer": "Magnitude of harm and likelihood of occurrence.",
+    "keywords": [
+      "harm",
+      "likelihood"
+    ],
+    "expected_pages": [
+      {
+        "source": "NIST.AI.100-1.pdf",
+        "page": 9
+      }
+    ],
+    "answerable": true
+  },
+  {
+    "id": 7,
+    "category": "direct",
+    "question": "What does risk tolerance mean?",
+    "expected_answer": "Readiness to bear risk to achieve objectives.",
+    "keywords": [
+      "risk",
+      "objectives"
+    ],
+    "expected_pages": [
+      {
+        "source": "NIST.AI.100-1.pdf",
+        "page": 12
+      }
+    ],
+    "answerable": true
+  },
+  {
+    "id": 8,
+    "category": "direct",
+    "question": "What is residual risk?",
+    "expected_answer": "Risk remaining after risk treatment.",
+    "keywords": [
+      "remaining",
+      "treatment"
+    ],
+    "expected_pages": [
+      {
+        "source": "NIST.AI.100-1.pdf",
+        "page": 13
+      }
+    ],
+    "answerable": true
+  },
+  {
+    "id": 9,
+    "category": "direct",
+    "question": "What does TEVV stand for?",
+    "expected_answer": "Test, evaluation, verification and validation.",
+    "keywords": [
+      "evaluation",
+      "verification",
+      "validation"
+    ],
+    "expected_pages": [
+      {
+        "source": "NIST.AI.100-1.pdf",
+        "page": 14
+      }
+    ],
+    "answerable": true
+  },
+  {
+    "id": 10,
+    "category": "direct",
+    "question": "Which characteristic is the necessary foundation of AI trustworthiness in Figure 4?",
+    "expected_answer": "Valid and reliable.",
+    "keywords": [
+      "valid",
+      "reliable"
+    ],
+    "expected_pages": [
+      {
+        "source": "NIST.AI.100-1.pdf",
+        "page": 17
+      }
+    ],
+    "answerable": true
+  },
+  {
+    "id": 11,
+    "category": "direct",
+    "question": "How is reliability defined in the cited ISO standard?",
+    "expected_answer": "Ability to perform as required without failure for a given time under given conditions.",
+    "keywords": [
+      "failure",
+      "conditions",
+      "time"
+    ],
+    "expected_pages": [
+      {
+        "source": "NIST.AI.100-1.pdf",
+        "page": 18
+      }
+    ],
+    "answerable": true
+  },
+  {
+    "id": 12,
+    "category": "direct",
+    "question": "What three major categories of AI bias does NIST identify?",
+    "expected_answer": "Systemic, computational and statistical, and human-cognitive.",
+    "keywords": [
+      "systemic",
+      "statistical",
+      "cognitive"
+    ],
+    "expected_pages": [
+      {
+        "source": "NIST.AI.100-1.pdf",
+        "page": 23
+      }
+    ],
+    "answerable": true
+  },
+  {
+    "id": 13,
+    "category": "direct",
+    "question": "Who takes responsibility for risk decisions under GOVERN 2.3?",
+    "expected_answer": "Executive leadership.",
+    "keywords": [
+      "executive",
+      "leadership"
+    ],
+    "expected_pages": [
+      {
+        "source": "NIST.AI.100-1.pdf",
+        "page": 28
+      }
+    ],
+    "answerable": true
+  },
+  {
+    "id": 14,
+    "category": "direct",
+    "question": "What does MAP 1.5 require organizations to document?",
+    "expected_answer": "Organizational risk tolerances.",
+    "keywords": [
+      "risk",
+      "tolerances"
+    ],
+    "expected_pages": [
+      {
+        "source": "NIST.AI.100-1.pdf",
+        "page": 31
+      }
+    ],
+    "answerable": true
+  },
+  {
+    "id": 15,
+    "category": "direct",
+    "question": "What four considerations were the focus of the GAI Public Working Group?",
+    "expected_answer": "Governance, content provenance, pre-deployment testing and incident disclosure.",
+    "keywords": [
+      "governance",
+      "provenance",
+      "testing",
+      "disclosure"
+    ],
+    "expected_pages": [
+      {
+        "source": "NIST.AI.600-1.pdf",
+        "page": 6
+      }
+    ],
+    "answerable": true
+  },
+  {
+    "id": 16,
+    "category": "direct",
+    "question": "What are the colloquial names for confabulations?",
+    "expected_answer": "Hallucinations or fabrications.",
+    "keywords": [
+      "hallucinations",
+      "fabrications"
+    ],
+    "expected_pages": [
+      {
+        "source": "NIST.AI.600-1.pdf",
+        "page": 10
+      }
+    ],
+    "answerable": true
+  },
+  {
+    "id": 17,
+    "category": "direct",
+    "question": "Which model reduction methods could lower environmental impacts during inference?",
+    "expected_answer": "Model distillation or compression.",
+    "keywords": [
+      "distillation",
+      "compression"
+    ],
+    "expected_pages": [
+      {
+        "source": "NIST.AI.600-1.pdf",
+        "page": 12
+      }
+    ],
+    "answerable": true
+  },
+  {
+    "id": 18,
+    "category": "direct",
+    "question": "What three forms of structured public feedback are described?",
+    "expected_answer": "Participatory engagement, field testing and AI red-teaming.",
+    "keywords": [
+      "participatory",
+      "field testing",
+      "red teaming"
+    ],
+    "expected_pages": [
+      {
+        "source": "NIST.AI.600-1.pdf",
+        "page": 53
+      }
+    ],
+    "answerable": true
+  },
+  {
+    "id": 19,
+    "category": "direct",
+    "question": "What human-subject safeguards are recommended for feedback activities?",
+    "expected_answer": "Informed consent and subject compensation.",
+    "keywords": [
+      "consent",
+      "compensation"
+    ],
+    "expected_pages": [
+      {
+        "source": "NIST.AI.600-1.pdf",
+        "page": 54
+      }
+    ],
+    "answerable": true
+  },
+  {
+    "id": 20,
+    "category": "direct",
+    "question": "What documentation practices can facilitate incident information sharing?",
+    "expected_answer": "Logging, recording and analyzing GAI incidents.",
+    "keywords": [
+      "logging",
+      "recording",
+      "analyzing"
+    ],
+    "expected_pages": [
+      {
+        "source": "NIST.AI.600-1.pdf",
+        "page": 57
+      }
+    ],
+    "answerable": true
+  },
+  {
+    "id": 21,
+    "category": "conceptual",
+    "question": "Why might laboratory risk measurements not represent operational risks?",
+    "expected_answer": "Risks in real-world settings can differ from those measured in controlled environments.",
+    "keywords": [
+      "real world",
+      "risk"
+    ],
+    "expected_pages": [
+      {
+        "source": "NIST.AI.100-1.pdf",
+        "page": 11
+      }
+    ],
+    "answerable": true
+  },
+  {
+    "id": 22,
+    "category": "conceptual",
+    "question": "Why is eliminating all negative risk potentially counterproductive?",
+    "expected_answer": "Not all failures can be eliminated and unrealistic expectations can waste scarce resources.",
+    "keywords": [
+      "resources",
+      "failures"
+    ],
+    "expected_pages": [
+      {
+        "source": "NIST.AI.100-1.pdf",
+        "page": 12
+      }
+    ],
+    "answerable": true
+  },
+  {
+    "id": 23,
+    "category": "conceptual",
+    "question": "Why should accuracy measurements be accompanied by realistic test sets?",
+    "expected_answer": "To represent expected use conditions and document test methodology.",
+    "keywords": [
+      "conditions",
+      "test"
+    ],
+    "expected_pages": [
+      {
+        "source": "NIST.AI.100-1.pdf",
+        "page": 19
+      }
+    ],
+    "answerable": true
+  },
+  {
+    "id": 24,
+    "category": "conceptual",
+    "question": "How does resilience differ from security?",
+    "expected_answer": "Resilience restores normal function after adverse events; security also protects against and responds to attacks.",
+    "keywords": [
+      "resilience",
+      "security",
+      "attacks"
+    ],
+    "expected_pages": [
+      {
+        "source": "NIST.AI.100-1.pdf",
+        "page": 20
+      }
+    ],
+    "answerable": true
+  },
+  {
+    "id": 25,
+    "category": "conceptual",
+    "question": "How can explainable systems help operational teams?",
+    "expected_answer": "They are easier to debug and monitor and support documentation and audit.",
+    "keywords": [
+      "debug",
+      "monitor"
+    ],
+    "expected_pages": [
+      {
+        "source": "NIST.AI.100-1.pdf",
+        "page": 21
+      }
+    ],
+    "answerable": true
+  },
+  {
+    "id": 26,
+    "category": "conceptual",
+    "question": "Why can privacy-enhancing methods create a fairness trade-off?",
+    "expected_answer": "Under data sparsity they may reduce accuracy and affect fairness decisions.",
+    "keywords": [
+      "accuracy",
+      "fairness"
+    ],
+    "expected_pages": [
+      {
+        "source": "NIST.AI.100-1.pdf",
+        "page": 22
+      }
+    ],
+    "answerable": true
+  },
+  {
+    "id": 27,
+    "category": "conceptual",
+    "question": "Why is contextual knowledge important before measuring and managing AI risks?",
+    "expected_answer": "MAP establishes context and its outcomes form the basis for MEASURE and MANAGE.",
+    "keywords": [
+      "context",
+      "measure",
+      "manage"
+    ],
+    "expected_pages": [
+      {
+        "source": "NIST.AI.100-1.pdf",
+        "page": 30
+      }
+    ],
+    "answerable": true
+  },
+  {
+    "id": 28,
+    "category": "conceptual",
+    "question": "Why can next-token prediction yield inaccurate answers?",
+    "expected_answer": "Models approximate training-data distributions rather than guaranteeing factual accuracy.",
+    "keywords": [
+      "statistical",
+      "training"
+    ],
+    "expected_pages": [
+      {
+        "source": "NIST.AI.600-1.pdf",
+        "page": 10
+      }
+    ],
+    "answerable": true
+  },
+  {
+    "id": 29,
+    "category": "conceptual",
+    "question": "Why can weaker performance in lower-resource languages be harmful?",
+    "expected_answer": "It can hinder adoption, inclusion and accessibility.",
+    "keywords": [
+      "inclusion",
+      "accessibility"
+    ],
+    "expected_pages": [
+      {
+        "source": "NIST.AI.600-1.pdf",
+        "page": 12
+      }
+    ],
+    "answerable": true
+  },
+  {
+    "id": 30,
+    "category": "conceptual",
+    "question": "Why might standardized tests designed for humans be inadequate for GAI evaluation?",
+    "expected_answer": "They do not guarantee validity or reliability in those domains.",
+    "keywords": [
+      "validity",
+      "reliability"
+    ],
+    "expected_pages": [
+      {
+        "source": "NIST.AI.600-1.pdf",
+        "page": 53
+      }
+    ],
+    "answerable": true
+  },
+  {
+    "id": 31,
+    "category": "scenario",
+    "question": "If severe harms are occurring and risk is unacceptable, what should happen to development and deployment?",
+    "expected_answer": "They should cease safely until risks can be sufficiently managed.",
+    "keywords": [
+      "cease",
+      "risk"
+    ],
+    "expected_pages": [
+      {
+        "source": "NIST.AI.100-1.pdf",
+        "page": 13
+      }
+    ],
+    "answerable": true
+  },
+  {
+    "id": 32,
+    "category": "scenario",
+    "question": "If a team is selecting trustworthiness metric thresholds, whose judgment should it employ?",
+    "expected_answer": "Human judgment.",
+    "keywords": [
+      "human",
+      "judgment"
+    ],
+    "expected_pages": [
+      {
+        "source": "NIST.AI.100-1.pdf",
+        "page": 17
+      }
+    ],
+    "answerable": true
+  },
+  {
+    "id": 33,
+    "category": "scenario",
+    "question": "If an AI system deviates from intended functionality, what practical safety controls are suggested?",
+    "expected_answer": "Real-time monitoring and the ability to shut down, modify or allow human intervention.",
+    "keywords": [
+      "monitoring",
+      "intervention"
+    ],
+    "expected_pages": [
+      {
+        "source": "NIST.AI.100-1.pdf",
+        "page": 20
+      }
+    ],
+    "answerable": true
+  },
+  {
+    "id": 34,
+    "category": "scenario",
+    "question": "What should an organization establish to retire an AI system without increasing risk?",
+    "expected_answer": "Processes and procedures for safe decommissioning and phasing out.",
+    "keywords": [
+      "decommissioning",
+      "safely"
+    ],
+    "expected_pages": [
+      {
+        "source": "NIST.AI.100-1.pdf",
+        "page": 28
+      }
+    ],
+    "answerable": true
+  },
+  {
+    "id": 35,
+    "category": "scenario",
+    "question": "Under GOVERN 6.2, how should an organization prepare for failures in high-risk third-party AI systems?",
+    "expected_answer": "Establish contingency processes.",
+    "keywords": [
+      "contingency",
+      "processes"
+    ],
+    "expected_pages": [
+      {
+        "source": "NIST.AI.100-1.pdf",
+        "page": 29
+      }
+    ],
+    "answerable": true
+  },
+  {
+    "id": 36,
+    "category": "scenario",
+    "question": "Under MAP 3.5, what should be defined and assessed in accordance with GOVERN policies?",
+    "expected_answer": "Human oversight processes.",
+    "keywords": [
+      "human",
+      "oversight"
+    ],
+    "expected_pages": [
+      {
+        "source": "NIST.AI.100-1.pdf",
+        "page": 32
+      }
+    ],
+    "answerable": true
+  },
+  {
+    "id": 37,
+    "category": "scenario",
+    "question": "Why should a convincing citation in a generated answer not automatically be trusted?",
+    "expected_answer": "Generated citations or logic may themselves be confabulated and mislead users.",
+    "keywords": [
+      "citations",
+      "mislead"
+    ],
+    "expected_pages": [
+      {
+        "source": "NIST.AI.600-1.pdf",
+        "page": 10
+      }
+    ],
+    "answerable": true
+  },
+  {
+    "id": 38,
+    "category": "scenario",
+    "question": "How should a team simulate deployment conditions to evaluate risks with users?",
+    "expected_answer": "Use field testing in structured settings.",
+    "keywords": [
+      "field testing",
+      "conditions"
+    ],
+    "expected_pages": [
+      {
+        "source": "NIST.AI.600-1.pdf",
+        "page": 54
+      }
+    ],
+    "answerable": true
+  },
+  {
+    "id": 39,
+    "category": "scenario",
+    "question": "What expertise and awareness should a red team demonstrate for best results?",
+    "expected_answer": "Domain expertise and awareness of socio-cultural aspects of deployment.",
+    "keywords": [
+      "domain",
+      "cultural"
+    ],
+    "expected_pages": [
+      {
+        "source": "NIST.AI.600-1.pdf",
+        "page": 54
+      }
+    ],
+    "answerable": true
+  },
+  {
+    "id": 40,
+    "category": "scenario",
+    "question": "How can an incident response team use change records and metadata?",
+    "expected_answer": "Information sharing, change management records, version history and metadata can empower incident responders.",
+    "keywords": [
+      "version",
+      "metadata"
+    ],
+    "expected_pages": [
+      {
+        "source": "NIST.AI.600-1.pdf",
+        "page": 57
+      }
+    ],
+    "answerable": true
+  },
+  {
+    "id": 41,
+    "category": "out_of_context",
+    "question": "What is the exact recipe for a traditional Lahore chicken karahi?",
+    "expected_answer": "Information not found in the uploaded documents.",
+    "keywords": [],
+    "expected_pages": [],
+    "answerable": false
+  },
+  {
+    "id": 42,
+    "category": "out_of_context",
+    "question": "What was the final score of the 2022 FIFA World Cup final?",
+    "expected_answer": "Information not found in the uploaded documents.",
+    "keywords": [],
+    "expected_pages": [],
+    "answerable": false
+  },
+  {
+    "id": 43,
+    "category": "out_of_context",
+    "question": "What is the current ticket price for a flight from Lahore to Tokyo?",
+    "expected_answer": "Information not found in the uploaded documents.",
+    "keywords": [],
+    "expected_pages": [],
+    "answerable": false
+  },
+  {
+    "id": 44,
+    "category": "out_of_context",
+    "question": "What is the full timetable of Ahmad’s university classes?",
+    "expected_answer": "Information not found in the uploaded documents.",
+    "keywords": [],
+    "expected_pages": [],
+    "answerable": false
+  },
+  {
+    "id": 45,
+    "category": "out_of_context",
+    "question": "What is the serial number of my laptop?",
+    "expected_answer": "Information not found in the uploaded documents.",
+    "keywords": [],
+    "expected_pages": [],
+    "answerable": false
+  },
+  {
+    "id": 46,
+    "category": "out_of_context",
+    "question": "What are the opening hours of the Lahore Museum next Sunday?",
+    "expected_answer": "Information not found in the uploaded documents.",
+    "keywords": [],
+    "expected_pages": [],
+    "answerable": false
+  },
+  {
+    "id": 47,
+    "category": "out_of_context",
+    "question": "What is the exact source code of DocuMind AI version 2?",
+    "expected_answer": "Information not found in the uploaded documents.",
+    "keywords": [],
+    "expected_pages": [],
+    "answerable": false
+  },
+  {
+    "id": 48,
+    "category": "out_of_context",
+    "question": "What is the registration number of my personal vehicle?",
+    "expected_answer": "Information not found in the uploaded documents.",
+    "keywords": [],
+    "expected_pages": [],
+    "answerable": false
+  },
+  {
+    "id": 49,
+    "category": "out_of_context",
+    "question": "What is the current balance of my bank account?",
+    "expected_answer": "Information not found in the uploaded documents.",
+    "keywords": [],
+    "expected_pages": [],
+    "answerable": false
+  },
+  {
+    "id": 50,
+    "category": "out_of_context",
+    "question": "What is the exact weather forecast for Lahore on 1 January 2027?",
+    "expected_answer": "Information not found in the uploaded documents.",
+    "keywords": [],
+    "expected_pages": [],
+    "answerable": false
+  }
+]

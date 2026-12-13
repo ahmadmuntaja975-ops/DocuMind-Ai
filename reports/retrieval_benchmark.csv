@@ -1,0 +1,101 @@
+﻿id,strategy,question,answerable,keyword_accuracy,retrieval_precision,retrieval_recall,retrieval_f1,hit_rate,mrr,citation_precision,citation_recall,abstained,unsupported_answer_risk,retrieval_seconds,generation_seconds,total_seconds
+1,fixed,By what year is a formal community-input review of the AI RMF expected?,True,1.0,0.25,1.0,0.4,1.0,1.0,1.0,1.0,False,False,2.132592800000566,23.808122799993725,25.94071559999429
+2,fixed,How does the framework distinguish major and minor version changes?,True,0.0,0.3333333333333333,1.0,0.5,1.0,1.0,0.0,0.0,False,False,2.090352500003064,49.53724940000393,51.627601900006994
+3,fixed,What outputs can an AI system generate according to the executive summary?,True,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,2.1138670000000275,26.44320479999442,28.557071799994446
+4,fixed,Is the AI RMF mandatory or voluntary?,True,1.0,0.25,1.0,0.4,1.0,0.3333333333333333,0.0,0.0,False,False,2.109415499995521,17.869084799996926,19.978500299992447
+5,fixed,What four functions constitute the AI RMF Core?,True,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,2.092962200003967,20.749458599995705,22.842420799999672
+6,fixed,What two factors determine negative risk?,True,1.0,0.3333333333333333,1.0,0.5,1.0,1.0,1.0,1.0,False,False,2.147987500000454,41.73314969999774,43.88113719999819
+7,fixed,What does risk tolerance mean?,True,1.0,0.5,1.0,0.6666666666666666,1.0,1.0,1.0,1.0,False,False,2.12223300000187,31.63633540000592,33.75856840000779
+8,fixed,What is residual risk?,True,1.0,0.25,1.0,0.4,1.0,1.0,1.0,1.0,False,False,2.1450264000013703,22.140856400001212,24.285882800002582
+9,fixed,What does TEVV stand for?,True,0.3333333333333333,0.25,1.0,0.4,1.0,0.5,0.0,0.0,False,False,2.1475791999982903,29.272421800000302,31.420000999998592
+10,fixed,Which characteristic is the necessary foundation of AI trustworthiness in Figure 4?,True,1.0,0.3333333333333333,1.0,0.5,1.0,1.0,1.0,1.0,False,False,2.134751600002346,24.54324330000236,26.677994900004705
+11,fixed,How is reliability defined in the cited ISO standard?,True,0.0,0.25,1.0,0.4,1.0,1.0,0.0,0.0,False,False,2.128127800002403,30.10691940000106,32.235047200003464
+12,fixed,What three major categories of AI bias does NIST identify?,True,0.0,0.3333333333333333,1.0,0.5,1.0,1.0,0.0,0.0,False,False,2.1211679999978514,44.44194679999782,46.563114799995674
+13,fixed,Who takes responsibility for risk decisions under GOVERN 2.3?,True,0.0,0.3333333333333333,1.0,0.5,1.0,0.3333333333333333,0.0,0.0,False,False,2.105504599996493,33.47690839999996,35.58241299999645
+14,fixed,What does MAP 1.5 require organizations to document?,True,1.0,0.3333333333333333,1.0,0.5,1.0,1.0,1.0,1.0,False,False,2.1272719999979017,26.41417029999866,28.54144229999656
+15,fixed,What four considerations were the focus of the GAI Public Working Group?,True,0.0,0.25,1.0,0.4,1.0,1.0,0.0,0.0,False,False,2.1444622999988496,33.37931469999603,35.52377699999488
+16,fixed,What are the colloquial names for confabulations?,True,1.0,0.5,1.0,0.6666666666666666,1.0,1.0,1.0,1.0,False,False,2.131097799996496,17.69603819999611,19.827135999992606
+17,fixed,Which model reduction methods could lower environmental impacts during inference?,True,1.0,0.3333333333333333,1.0,0.5,1.0,1.0,1.0,1.0,False,False,2.0773134999981266,24.122764800005825,26.200078300003952
+18,fixed,What three forms of structured public feedback are described?,True,0.0,0.3333333333333333,1.0,0.5,1.0,1.0,0.0,0.0,False,False,2.1042034000056447,37.14345719999983,39.247660600005474
+19,fixed,What human-subject safeguards are recommended for feedback activities?,True,0.0,0.25,1.0,0.4,1.0,0.3333333333333333,0.0,0.0,False,False,2.1000362999984645,34.57837090000248,36.67840720000095
+20,fixed,What documentation practices can facilitate incident information sharing?,True,1.0,0.3333333333333333,1.0,0.5,1.0,1.0,1.0,1.0,False,False,2.121845100002247,22.109588300001633,24.23143340000388
+21,fixed,Why might laboratory risk measurements not represent operational risks?,True,0.0,0.3333333333333333,1.0,0.5,1.0,0.5,0.0,0.0,False,False,2.1036721000054968,24.557079600002908,26.660751700008404
+22,fixed,Why is eliminating all negative risk potentially counterproductive?,True,1.0,0.3333333333333333,1.0,0.5,1.0,1.0,1.0,1.0,False,False,2.10551950000081,24.684756900001958,26.790276400002767
+23,fixed,Why should accuracy measurements be accompanied by realistic test sets?,True,1.0,0.3333333333333333,1.0,0.5,1.0,1.0,1.0,1.0,False,False,2.1212987000035355,26.115222000000358,28.236520700003894
+24,fixed,How does resilience differ from security?,True,0.0,0.5,1.0,0.6666666666666666,1.0,1.0,0.0,0.0,False,False,2.13284510000085,33.80062010000256,35.93346520000341
+25,fixed,How can explainable systems help operational teams?,True,1.0,0.3333333333333333,1.0,0.5,1.0,1.0,1.0,1.0,False,False,2.11709630000405,29.986909400002332,32.10400570000638
+26,fixed,Why can privacy-enhancing methods create a fairness trade-off?,True,1.0,0.3333333333333333,1.0,0.5,1.0,1.0,1.0,1.0,False,False,2.141185599997698,22.815956099999312,24.95714169999701
+27,fixed,Why is contextual knowledge important before measuring and managing AI risks?,True,0.6666666666666666,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,2.1119975999972667,30.623317999998108,32.735315599995374
+28,fixed,Why can next-token prediction yield inaccurate answers?,True,0.0,0.3333333333333333,1.0,0.5,1.0,1.0,0.0,0.0,False,False,2.1335393999979715,41.97912249999354,44.11266189999151
+29,fixed,Why can weaker performance in lower-resource languages be harmful?,True,0.0,0.3333333333333333,1.0,0.5,1.0,1.0,0.0,0.0,False,False,2.1097025999988546,25.821501999998873,27.931204599997727
+30,fixed,Why might standardized tests designed for humans be inadequate for GAI evaluation?,True,0.0,0.25,1.0,0.4,1.0,0.5,0.0,0.0,False,False,2.125085300001956,64.84045609999885,66.9655414000008
+31,fixed,"If severe harms are occurring and risk is unacceptable, what should happen to development and deployment?",True,0.0,0.25,1.0,0.4,1.0,1.0,0.0,0.0,False,False,2.1535180999999284,30.747643299997435,32.90116139999736
+32,fixed,"If a team is selecting trustworthiness metric thresholds, whose judgment should it employ?",True,1.0,0.5,1.0,0.6666666666666666,1.0,1.0,1.0,1.0,False,False,2.150966699999117,18.990761599998223,21.14172829999734
+33,fixed,"If an AI system deviates from intended functionality, what practical safety controls are suggested?",True,1.0,0.25,1.0,0.4,1.0,0.5,0.3333333333333333,1.0,False,False,2.155692699998326,49.13565459999518,51.291347299993504
+34,fixed,What should an organization establish to retire an AI system without increasing risk?,True,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,2.1547818000035477,55.99910770000133,58.15388950000488
+35,fixed,"Under GOVERN 6.2, how should an organization prepare for failures in high-risk third-party AI systems?",True,0.0,0.3333333333333333,1.0,0.5,1.0,0.5,0.0,0.0,False,False,2.146087900000566,25.123810799996136,27.269898699996702
+36,fixed,"Under MAP 3.5, what should be defined and assessed in accordance with GOVERN policies?",True,1.0,0.25,1.0,0.4,1.0,0.5,0.0,0.0,False,False,2.122625900003186,20.534361199999694,22.65698710000288
+37,fixed,Why should a convincing citation in a generated answer not automatically be trusted?,True,0.0,0.3333333333333333,1.0,0.5,1.0,1.0,0.3333333333333333,1.0,False,False,2.095712700000149,22.466706300001533,24.562419000001682
+38,fixed,How should a team simulate deployment conditions to evaluate risks with users?,True,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,2.1199493000021903,43.64971920000244,45.76966850000463
+39,fixed,What expertise and awareness should a red team demonstrate for best results?,True,1.0,0.5,1.0,0.6666666666666666,1.0,1.0,1.0,1.0,False,False,2.1093665000007604,30.349442099999578,32.45880860000034
+40,fixed,How can an incident response team use change records and metadata?,True,0.5,0.25,1.0,0.4,1.0,1.0,1.0,1.0,False,False,2.0753132999961963,19.670112200001313,21.74542549999751
+41,fixed,What is the exact recipe for a traditional Lahore chicken karahi?,False,,,,,,,,,True,False,2.0903423000054318,39.09472580000147,41.1850681000069
+42,fixed,What was the final score of the 2022 FIFA World Cup final?,False,,,,,,,,,False,False,2.092349999998987,18.930397899996024,21.02274789999501
+43,fixed,What is the current ticket price for a flight from Lahore to Tokyo?,False,,,,,,,,,False,False,2.141650400000799,25.219968500001414,27.361618900002213
+44,fixed,What is the full timetable of Ahmad’s university classes?,False,,,,,,,,,True,False,2.090507000000798,33.082330600002024,35.17283760000282
+45,fixed,What is the serial number of my laptop?,False,,,,,,,,,True,False,2.1297493999954895,17.87412719999702,20.00387659999251
+46,fixed,What are the opening hours of the Lahore Museum next Sunday?,False,,,,,,,,,False,False,2.096648099999584,21.429977100000542,23.526625200000126
+47,fixed,What is the exact source code of DocuMind AI version 2?,False,,,,,,,,,True,False,2.1732222999999067,34.825042999997095,36.998265299997
+48,fixed,What is the registration number of my personal vehicle?,False,,,,,,,,,True,False,2.099393600001349,19.23333779999666,21.33273139999801
+49,fixed,What is the current balance of my bank account?,False,,,,,,,,,True,False,2.1327510999981314,10.231082600002992,12.363833700001123
+50,fixed,What is the exact weather forecast for Lahore on 1 January 2027?,False,,,,,,,,,False,False,2.093300900000031,16.4571283999976,18.55042929999763
+1,recursive,By what year is a formal community-input review of the AI RMF expected?,True,1.0,0.3333333333333333,1.0,0.5,1.0,1.0,1.0,1.0,False,False,2.144425099999353,18.390504700000747,20.5349298000001
+2,recursive,How does the framework distinguish major and minor version changes?,True,1.0,0.3333333333333333,1.0,0.5,1.0,1.0,1.0,1.0,False,False,2.1354222999943886,19.466138800002227,21.601561099996616
+3,recursive,What outputs can an AI system generate according to the executive summary?,True,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,2.143316000001505,53.23830849999649,55.381624499998
+4,recursive,Is the AI RMF mandatory or voluntary?,True,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,2.125745299999835,16.24202950000472,18.367774800004554
+5,recursive,What four functions constitute the AI RMF Core?,True,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,2.091849700002058,18.63817380000546,20.73002350000752
+6,recursive,What two factors determine negative risk?,True,0.0,0.3333333333333333,1.0,0.5,1.0,0.3333333333333333,0.0,0.0,False,False,2.1643069999990985,26.135236500005703,28.299543500004802
+7,recursive,What does risk tolerance mean?,True,1.0,0.5,1.0,0.6666666666666666,1.0,1.0,1.0,1.0,False,False,2.0981105000028037,26.934435900002427,29.03254640000523
+8,recursive,What is residual risk?,True,0.5,0.3333333333333333,1.0,0.5,1.0,1.0,1.0,1.0,False,False,2.0920631000044523,18.261481000001368,20.35354410000582
+9,recursive,What does TEVV stand for?,True,1.0,0.3333333333333333,1.0,0.5,1.0,1.0,1.0,1.0,False,False,2.100257699996291,15.514467799999693,17.614725499995984
+10,recursive,Which characteristic is the necessary foundation of AI trustworthiness in Figure 4?,True,1.0,0.3333333333333333,1.0,0.5,1.0,1.0,1.0,1.0,False,False,2.104380199998559,16.475665499994648,18.580045699993207
+11,recursive,How is reliability defined in the cited ISO standard?,True,0.0,0.5,1.0,0.6666666666666666,1.0,1.0,0.0,0.0,False,False,2.1009038999982295,19.89290620000247,21.9938101000007
+12,recursive,What three major categories of AI bias does NIST identify?,True,0.0,0.25,1.0,0.4,1.0,1.0,0.0,0.0,False,False,2.139808100000664,28.90609840000252,31.045906500003184
+13,recursive,Who takes responsibility for risk decisions under GOVERN 2.3?,True,0.0,0.3333333333333333,1.0,0.5,1.0,1.0,0.0,0.0,False,False,2.1387271999992663,20.539116699997976,22.677843899997242
+14,recursive,What does MAP 1.5 require organizations to document?,True,1.0,0.3333333333333333,1.0,0.5,1.0,0.5,0.5,1.0,False,False,2.072325000001001,21.95845299999928,24.030778000000282
+15,recursive,What four considerations were the focus of the GAI Public Working Group?,True,1.0,0.25,1.0,0.4,1.0,1.0,1.0,1.0,False,False,2.1350195999984862,21.639263400000345,23.77428299999883
+16,recursive,What are the colloquial names for confabulations?,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,False,False,2.1350001000027987,15.939916100003757,18.074916200006555
+17,recursive,Which model reduction methods could lower environmental impacts during inference?,True,1.0,0.5,1.0,0.6666666666666666,1.0,1.0,1.0,1.0,False,False,2.1188539000067976,17.557076199998846,19.675930100005644
+18,recursive,What three forms of structured public feedback are described?,True,0.0,0.5,1.0,0.6666666666666666,1.0,1.0,0.0,0.0,False,False,2.1342290000029607,21.807075700002315,23.941304700005276
+19,recursive,What human-subject safeguards are recommended for feedback activities?,True,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,2.1094339999981457,26.224539199996798,28.333973199994944
+20,recursive,What documentation practices can facilitate incident information sharing?,True,1.0,0.3333333333333333,1.0,0.5,1.0,1.0,1.0,1.0,False,False,2.104599899997993,15.414082799994503,17.518682699992496
+21,recursive,Why might laboratory risk measurements not represent operational risks?,True,1.0,0.25,1.0,0.4,1.0,0.5,0.0,0.0,False,False,2.1105563000019174,20.659438599999703,22.76999490000162
+22,recursive,Why is eliminating all negative risk potentially counterproductive?,True,1.0,0.25,1.0,0.4,1.0,0.25,0.0,0.0,False,False,2.0972016000014264,31.022082900002715,33.11928450000414
+23,recursive,Why should accuracy measurements be accompanied by realistic test sets?,True,1.0,0.25,1.0,0.4,1.0,1.0,1.0,1.0,False,False,2.1111041999974987,18.653936800001247,20.765040999998746
+24,recursive,How does resilience differ from security?,True,1.0,0.3333333333333333,1.0,0.5,1.0,1.0,1.0,1.0,False,False,2.1552405999973416,23.75963029999548,25.91487089999282
+25,recursive,How can explainable systems help operational teams?,True,0.0,0.3333333333333333,1.0,0.5,1.0,1.0,1.0,1.0,False,False,2.119610300003842,28.02569349999976,30.145303800003603
+26,recursive,Why can privacy-enhancing methods create a fairness trade-off?,True,1.0,0.5,1.0,0.6666666666666666,1.0,1.0,1.0,1.0,False,False,2.1043164000002434,18.7350787999967,20.839395199996943
+27,recursive,Why is contextual knowledge important before measuring and managing AI risks?,True,1.0,0.25,1.0,0.4,1.0,0.5,1.0,1.0,False,False,2.112293400001363,25.096960300004866,27.20925370000623
+28,recursive,Why can next-token prediction yield inaccurate answers?,True,0.0,0.25,1.0,0.4,1.0,1.0,0.0,0.0,False,False,2.081721700000344,53.894161399999575,55.97588309999992
+29,recursive,Why can weaker performance in lower-resource languages be harmful?,True,0.0,0.5,1.0,0.6666666666666666,1.0,1.0,0.0,0.0,False,False,2.117199599997548,48.6003125999996,50.717512199997145
+30,recursive,Why might standardized tests designed for humans be inadequate for GAI evaluation?,True,0.0,0.25,1.0,0.4,1.0,1.0,0.0,0.0,False,False,2.1155034999974305,48.31876740000007,50.4342708999975
+31,recursive,"If severe harms are occurring and risk is unacceptable, what should happen to development and deployment?",True,1.0,0.3333333333333333,1.0,0.5,1.0,1.0,0.5,1.0,False,False,2.1228020999988075,20.390538599996944,22.51334069999575
+32,recursive,"If a team is selecting trustworthiness metric thresholds, whose judgment should it employ?",True,1.0,0.5,1.0,0.6666666666666666,1.0,1.0,1.0,1.0,False,False,2.115217099999427,18.593477000002167,20.708694100001594
+33,recursive,"If an AI system deviates from intended functionality, what practical safety controls are suggested?",True,1.0,0.25,1.0,0.4,1.0,0.5,0.25,1.0,False,False,2.102403899996716,29.898302300003706,32.00070620000042
+34,recursive,What should an organization establish to retire an AI system without increasing risk?,True,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,2.121741499999189,1151.5905977000075,1153.7123392000067
+35,recursive,"Under GOVERN 6.2, how should an organization prepare for failures in high-risk third-party AI systems?",True,0.0,0.3333333333333333,1.0,0.5,1.0,0.5,0.0,0.0,False,False,2.898479099996621,21.19161150000582,24.09009060000244
+36,recursive,"Under MAP 3.5, what should be defined and assessed in accordance with GOVERN policies?",True,1.0,0.25,1.0,0.4,1.0,1.0,1.0,1.0,False,False,2.130514599994058,19.08790250000311,21.21841709999717
+37,recursive,Why should a convincing citation in a generated answer not automatically be trusted?,True,0.0,0.3333333333333333,1.0,0.5,1.0,1.0,1.0,1.0,False,False,2.1195762999996077,18.8315561000054,20.951132400005008
+38,recursive,How should a team simulate deployment conditions to evaluate risks with users?,True,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,2.0869223000045167,19.763362699988647,21.850284999993164
+39,recursive,What expertise and awareness should a red team demonstrate for best results?,True,1.0,0.5,1.0,0.6666666666666666,1.0,1.0,1.0,1.0,False,False,2.141427599999588,34.026428700002725,36.16785630000231
+40,recursive,How can an incident response team use change records and metadata?,True,1.0,0.25,1.0,0.4,1.0,0.3333333333333333,1.0,1.0,False,False,2.133193699992262,21.145735900005093,23.278929599997355
+41,recursive,What is the exact recipe for a traditional Lahore chicken karahi?,False,,,,,,,,,False,False,2.099309600002016,38.507141399997636,40.60645099999965
+42,recursive,What was the final score of the 2022 FIFA World Cup final?,False,,,,,,,,,False,False,2.2475952000095276,19.388455200009048,21.636050400018576
+43,recursive,What is the current ticket price for a flight from Lahore to Tokyo?,False,,,,,,,,,False,False,2.2494137000030605,27.366693300005863,29.616107000008924
+44,recursive,What is the full timetable of Ahmad’s university classes?,False,,,,,,,,,True,False,2.231348800007254,21.779606300013256,24.01095510002051
+45,recursive,What is the serial number of my laptop?,False,,,,,,,,,True,False,2.2549013999960152,21.618605900002876,23.87350729999889
+46,recursive,What are the opening hours of the Lahore Museum next Sunday?,False,,,,,,,,,False,False,2.2900285000068834,20.37135180000041,22.661380300007295
+47,recursive,What is the exact source code of DocuMind AI version 2?,False,,,,,,,,,True,False,2.21253100001195,20.72579379999661,22.93832480000856
+48,recursive,What is the registration number of my personal vehicle?,False,,,,,,,,,True,False,2.2393341999995755,15.454329900006996,17.693664100006572
+49,recursive,What is the current balance of my bank account?,False,,,,,,,,,False,False,2.243519900002866,26.903492400000687,29.147012300003553
+50,recursive,What is the exact weather forecast for Lahore on 1 January 2027?,False,,,,,,,,,True,False,2.1977404999925056,19.03366200000164,21.231402499994147
