@@ -1,0 +1,48 @@
+{
+    "project": "DocuMind AI V2",
+    "evaluation_type": "Structural chunking comparison",
+    "generated_at": "2026-12-13T15:10:49.491170+00:00",
+    "corpus_files": [
+        "NIST.AI.100-1.pdf",
+        "NIST.AI.600-1.pdf"
+    ],
+    "extracted_pages": 112,
+    "readable_pages": 109,
+    "configuration": {
+        "fixed": {
+            "chunk_size_words": 180,
+            "overlap_words": 40
+        },
+        "recursive": {
+            "chunk_size_characters": 1100,
+            "maximum_overlap_characters": 240
+        }
+    },
+    "results": [
+        {
+            "strategy": "fixed",
+            "total_chunks": 293,
+            "average_words": 150.67,
+            "minimum_words": 9,
+            "maximum_words": 180,
+            "average_characters": 1074.75,
+            "minimum_characters": 76,
+            "maximum_characters": 1842,
+            "chunking_time_seconds": 0.004801,
+            "source_pages_covered": 112
+        },
+        {
+            "strategy": "recursive",
+            "total_chunks": 345,
+            "average_words": 129.31,
+            "minimum_words": 9,
+            "maximum_words": 192,
+            "average_characters": 934.7,
+            "minimum_characters": 76,
+            "maximum_characters": 1099,
+            "chunking_time_seconds": 0.004216,
+            "source_pages_covered": 112
+        }
+    ],
+    "conclusion": "Retrieval benchmark required before selecting a winning strategy."
+}

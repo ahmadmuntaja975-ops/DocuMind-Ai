@@ -5,15 +5,27 @@ import requests
 
 from threading import RLock
 
-from backend.document_loader import (
-    extract_document,
-    create_chunks
-)
+from backend.document_loader import extract_document
 
+from backend.chunking import create_strategy_chunks
+
+
+# ==========================================
+# DOCUMIND AI V2
+# ADVANCED RAG ENGINE
+# ==========================================
 
 class RAGEngine:
 
-    def __init__(self):
+    def __init__(self, strategy="fixed"):
+
+        if strategy not in ("fixed", "recursive"):
+
+            raise ValueError(
+                "Invalid chunking strategy"
+            )
+
+        self.strategy = strategy
 
         self.base_url = "http://localhost:11434"
 
@@ -28,6 +40,10 @@ class RAGEngine:
         self.lock = RLock()
 
 
+    # ==========================================
+    # GENERATE EMBEDDINGS
+    # ==========================================
+
     def generate_embeddings(self, texts):
 
         response = requests.post(
@@ -35,11 +51,15 @@ class RAGEngine:
             f"{self.base_url}/api/embed",
 
             json={
+
                 "model": self.embedding_model,
+
                 "input": texts
+
             },
 
             timeout=300
+
         )
 
         response.raise_for_status()
@@ -47,34 +67,59 @@ class RAGEngine:
         data = response.json()
 
         embeddings = np.array(
+
             data["embeddings"],
+
             dtype=np.float32
+
         )
 
         norms = np.linalg.norm(
+
             embeddings,
+
             axis=1,
+
             keepdims=True
+
         )
 
-        return embeddings / np.maximum(norms, 1e-12)
+        return embeddings / np.maximum(
+            norms,
+            1e-12
+        )
 
+
+    # ==========================================
+    # DOCUMENT PROCESSING
+    # ==========================================
 
     def add_document(self, file_path):
 
         pages = extract_document(file_path)
 
-        new_chunks = create_chunks(pages)
+        new_chunks = create_strategy_chunks(
+
+            pages,
+
+            strategy=self.strategy
+
+        )
 
         if not new_chunks:
 
             raise ValueError(
+
                 "No readable text found in document."
+
             )
 
         texts = [
+
             "search_document: " + chunk["text"]
+
             for chunk in new_chunks
+
         ]
 
         batches = []
@@ -84,7 +129,9 @@ class RAGEngine:
             batch = texts[start:start + 16]
 
             batches.append(
+
                 self.generate_embeddings(batch)
+
             )
 
         new_embeddings = np.vstack(batches)
@@ -104,14 +151,29 @@ class RAGEngine:
             else:
 
                 self.embeddings = np.vstack([
+
                     self.embeddings,
+
                     new_embeddings
+
                 ])
 
         return len(new_chunks)
 
 
+    # ==========================================
+    # RETRIEVAL ENGINE
+    # ==========================================
+
     def retrieve(self, question, top_k=4):
+
+        if not question.strip():
+
+            return []
+
+        if top_k <= 0:
+
+            return []
 
         with self.lock:
 
@@ -120,17 +182,23 @@ class RAGEngine:
                 return []
 
         question_embedding = self.generate_embeddings([
+
             "search_query: " + question
+
         ])[0]
 
         with self.lock:
 
             if self.embeddings is None:
+
                 return []
 
             scores = np.dot(
+
                 self.embeddings,
+
                 question_embedding
+
             )
 
             indices = np.argsort(scores)[::-1][:top_k]
@@ -142,6 +210,7 @@ class RAGEngine:
                 score = float(scores[index])
 
                 if score < 0.20:
+
                     continue
 
                 chunk = dict(self.chunks[index])
@@ -153,23 +222,55 @@ class RAGEngine:
         return results
 
 
-    def answer_question(self, question):
+    # ==========================================
+    # FALLBACK RESPONSE
+    # ==========================================
 
-        results = self.retrieve(question)
+    def fallback_response(self):
+
+        return {
+
+            "answer": (
+
+                "Information not found in the "
+
+                "uploaded documents."
+
+            ),
+
+            "citations": []
+
+        }
+
+
+    # ==========================================
+    # ANSWER GENERATION
+    # ==========================================
+
+    def answer_question(
+        self,
+        question,
+        retrieved_results=None
+    ):
+
+        if retrieved_results is None:
+
+            results = self.retrieve(question)
+
+        else:
+
+            results = retrieved_results
 
         if not results:
 
-            return {
-                "answer": (
-                    "Information not found in the "
-                    "uploaded documents."
-                ),
-                "citations": []
-            }
+            return self.fallback_response()
 
         context_parts = []
 
-        for number, item in enumerate(results, start=1):
+        for number, item in enumerate(
+            results,
+            start=1
+        ):
 
             context_parts.append(
 
@@ -198,6 +299,7 @@ Follow these rules:
 6. If information is unavailable, respond exactly:
    INFORMATION_NOT_FOUND
 7. Keep answers professional and clear.
+8. Do not use external knowledge to answer questions.
 """
 
         user_prompt = f"""
@@ -223,13 +325,19 @@ Provide an answer with accurate source citations.
                 "messages": [
 
                     {
+
                         "role": "system",
+
                         "content": system_prompt
+
                     },
 
                     {
+
                         "role": "user",
+
                         "content": user_prompt
+
                     }
 
                 ],
@@ -237,8 +345,11 @@ Provide an answer with accurate source citations.
                 "stream": False,
 
                 "options": {
+
                     "temperature": 0.1,
+
                     "num_predict": 512
+
                 }
 
             },
@@ -251,47 +362,77 @@ Provide an answer with accurate source citations.
 
         answer = response.json()["message"]["content"]
 
-        if "INFORMATION_NOT_FOUND" in answer:
+        answer = answer.strip()
 
-            return {
-                "answer": (
-                    "Information not found in the "
-                    "uploaded documents."
-                ),
-                "citations": []
-            }
+
+        # ==========================================
+        # INFORMATION NOT FOUND
+        # ==========================================
+
+        if "INFORMATION_NOT_FOUND" in answer.upper():
+
+            return self.fallback_response()
+
+
+        # ==========================================
+        # CITATION VALIDATION
+        # ==========================================
 
         references = {
 
             int(number)
 
             for number in re.findall(
+
                 r"\[(\d+)\]",
+
                 answer
+
             )
 
         }
 
         valid_references = set(
+
             range(1, len(results) + 1)
+
         )
 
         if (
+
             not references
-            or not references.issubset(valid_references)
+
+            or not references.issubset(
+                valid_references
+            )
+
         ):
 
             return {
+
                 "answer": (
+
                     "A reliably cited answer could not "
+
                     "be generated. Try a more specific question."
+
                 ),
+
                 "citations": []
+
             }
+
+
+        # ==========================================
+        # STRUCTURED SOURCE CITATIONS
+        # ==========================================
 
         citations = []
 
-        for number, item in enumerate(results, start=1):
+        for number, item in enumerate(
+            results,
+            start=1
+        ):
 
             if number in references:
 
@@ -305,7 +446,11 @@ Provide an answer with accurate source citations.
 
                     "passage": item["text"],
 
-                    "score": item["score"]
+                    "score": item["score"],
+
+                    "chunk_id": item.get("chunk_id"),
+
+                    "strategy": self.strategy
 
                 })
 
@@ -317,6 +462,82 @@ Provide an answer with accurate source citations.
 
         }
 
+
+    # ==========================================
+    # CHUNKING STRATEGY CONFIGURATION
+    # ==========================================
+
+    def get_chunking_config(self):
+
+        if self.strategy == "fixed":
+
+            return {
+
+                "strategy": "fixed",
+
+                "name": "Fixed Sliding Window",
+
+                "chunk_size": 180,
+
+                "overlap": 40,
+
+                "unit": "words"
+
+            }
+
+        return {
+
+            "strategy": "recursive",
+
+            "name": "Recursive Character Chunking",
+
+            "chunk_size": 1100,
+
+            "overlap": 240,
+
+            "unit": "characters"
+
+        }
+
+
+    # ==========================================
+    # CHANGE CHUNKING STRATEGY
+    # ==========================================
+
+    def set_strategy(self, strategy):
+
+        if strategy not in ("fixed", "recursive"):
+
+            raise ValueError(
+
+                "Invalid chunking strategy."
+
+            )
+
+        with self.lock:
+
+            if strategy == self.strategy:
+
+                return self.get_chunking_config()
+
+            if self.chunks:
+
+                raise ValueError(
+
+                    "Reset the workspace before changing "
+
+                    "the chunking strategy."
+
+                )
+
+            self.strategy = strategy
+
+        return self.get_chunking_config()
+
+
+    # ==========================================
+    # SYSTEM STATISTICS
+    # ==========================================
 
     def get_stats(self):
 
@@ -336,10 +557,35 @@ Provide an answer with accurate source citations.
 
                 "model": self.model_name,
 
-                "embedding_model": self.embedding_model
+                "embedding_model": self.embedding_model,
+
+                "strategy": self.strategy,
+
+                "chunking_config":
+                    self.get_chunking_config(),
+
+                "indexed_pages": len({
+
+                    (
+
+                        chunk["source"],
+
+                        chunk["page"]
+
+                    )
+
+                    for chunk in self.chunks
+
+                    if chunk["page"] is not None
+
+                })
 
             }
 
+
+    # ==========================================
+    # RESET WORKSPACE
+    # ==========================================
 
     def reset(self):
 
@@ -348,3 +594,8 @@ Provide an answer with accurate source citations.
             self.chunks = []
 
             self.embeddings = None
+
+
+# ==========================================
+# END OF DOCUMIND AI V2 RAG ENGINE
+# ==========================================
